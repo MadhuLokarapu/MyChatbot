@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Infinity AI | MyChatbot</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+            <div class="logo">∞</div>
+            <h2>Infinity AI</h2>
+        </div>
+
+        <button class="new-chat-btn" id="newChatBtn">
+            ＋ New Chat
+        </button>
+
+        <div class="sidebar-section">
+
+            <p class="sidebar-heading">YOUR CONVERSATIONS</p>
+
+            <div id="chatHistory" class="chat-history">
+                <p class="history-empty">No conversations yet.</p>
+            </div>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="profile">
+                <div class="profile-icon">M</div>
+
+                <div>
+                    <h4>MyChatbot</h4>
+                    <p>Personal AI Assistant</p>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Navigation -->
+        <header class="topbar">
+
+            <div class="topbar-title">
+                <span>∞</span>
+                <h3>Infinity AI</h3>
+            </div>
+
+            <div class="topbar-status">
+                <span class="status-dot"></span>
+                AI Assistant
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Screen -->
+        <section id="welcomeScreen" class="welcome-screen">
+
+            <div class="welcome-content">
+
+                <div class="welcome-logo">∞</div>
+
+                <h1>Welcome to Infinity AI</h1>
+
+                <p>
+                    Your intelligent assistant is ready.
+                    What would you like to explore today?
+                </p>
+
+
+                <div class="suggestion-cards">
+
+                    <button class="suggestion-card"
+                        data-prompt="Explain Python programming in simple words">
+
+                        <span>⌘</span>
+                        <h3>Learn Something</h3>
+                        <p>Explore new topics and concepts.</p>
+
+                    </button>
+
+
+                    <button class="suggestion-card"
+                        data-prompt="Give me some creative project ideas">
+
+                        <span>✦</span>
+                        <h3>Get Ideas</h3>
+                        <p>Discover creative possibilities.</p>
+
+                    </button>
+
+
+                    <button class="suggestion-card"
+                        data-prompt="Help me write a professional email">
+
+                        <span>✎</span>
+                        <h3>Writing Help</h3>
+                        <p>Create and improve your writing.</p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Conversation Area -->
+        <section id="chatArea" class="chat-area hidden">
+
+            <div id="messages" class="messages">
+            </div>
+
+        </section>
+
+
+        <!-- Message Input -->
+        <footer class="input-section">
+
+            <form id="chatForm" class="chat-form">
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Ask Infinity AI anything..."
+                    rows="1"
+                    required
+                ></textarea>
+
+                <button type="submit" id="sendBtn">
+                    ➤
+                </button>
+
+            </form>
+
+            <p class="input-note">
+                Infinity AI can make mistakes.
+                Verify important information.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
